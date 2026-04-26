@@ -1,0 +1,3 @@
+# BRICKIFY
+
+Mosaic generator project.
